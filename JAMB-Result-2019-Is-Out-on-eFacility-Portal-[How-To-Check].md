@@ -1,4 +1,4 @@
-The 2019 JAMB outcome is out on the result checker at (www.jamb.org.ng). This's the outcome of JAMB CBT UTME for 2019. At the moment of releasing this report, the JAMB outcomes are at last out.
+The 2019 JAMB outcome is out on the result checker at (jamb). This's the outcome of JAMB CBT UTME for 2019. At the moment of releasing this report, the JAMB outcomes are at last out.
 
 We hereby inform many applicants that sat for the 2019 JAMB UTME they can right now investigate their results online.
 
